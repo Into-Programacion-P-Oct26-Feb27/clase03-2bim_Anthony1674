@@ -30,6 +30,9 @@ public class Ejemplo062 {
                 valor = arreglo1[fila][col];
                 sumaIndices = fila + col ;
                 if (sumaIndices % 2 == 0 && sumaIndices > 0) {
+                    /*
+                    es un número par y, al mismo tiempo, mayor que cero es decir, un número par positivo
+                    */
                     suma = suma + valor;
                 }
 
